@@ -1,0 +1,3 @@
+Convertir OST en PST Outil qui transfère et ouvre facilement le fichier OST dans un nouveau fichier PST créé avec une précision totale. Vous pouvez convertir les e-mails OST complets, le calendrier, les contacts, les listes de tâches, les journaux, les notes, etc. sans aucun changement. Cette application vous permet de restaurer les données OST aux formats PST, EML, MSG et HTML. Il divise le gros fichier PST en petit fichier PST selon votre exigence. Avant la conversion réelle, il affiche un aperçu de la boîte aux lettres récupérée ainsi que des e-mails, des notes, des pièces jointes et bien d'autres, etc. …….
+
+Vartika **[convertisseur ost en pst](https://www.vartikasoftware.com/blog/OST-to-PST-Converter.html)**
